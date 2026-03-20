@@ -144,3 +144,23 @@ exercises.c:91:1: error: expected identifier or ‘(’ before ‘while’
    91 | while(num != NULL)
       | ^~~~~
 a83fa40
+Fri Mar 20 06:13:01 PM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+exercises.c:81:19: error: initializer element is not constant
+   81 | Stack* auxiliar = create_stack();
+      |                   ^~~~~~~~~~~~
+exercises.c:82:22: error: ‘P1’ undeclared here (not in a function); did you mean ‘y1’?
+   82 | void* elemento = top(P1);
+      |                      ^~
+      |                      y1
+exercises.c:84:1: error: expected identifier or ‘(’ before ‘while’
+   84 | while(elemto != NULL)
+      | ^~~~~
+exercises.c:90:13: error: initializer element is not constant
+   90 | void* num = top(auxiliar);
+      |             ^~~
+exercises.c:91:1: error: expected identifier or ‘(’ before ‘while’
+   91 | while(num != NULL)
+      | ^~~~~
+d649824
