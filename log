@@ -48,3 +48,32 @@ exercises.c:93:1: error: expected identifier or ‘(’ before ‘while’
    93 | while(num != NULL)
       | ^~~~~
 922aeda
+Fri Mar 20 06:05:42 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c:81:19: error: implicit declaration of function ‘createStack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+   81 | Stack* auxiliar = createStack();
+      |                   ^~~~~~~~~~~
+      |                   create_stack
+exercises.c:81:19: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c:81:19: error: initializer element is not constant
+exercises.c:82:20: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   82 | Stack* auxiliar2 = createStack();
+      |                    ^~~~~~~~~~~
+exercises.c:82:20: error: initializer element is not constant
+exercises.c:83:22: error: ‘P1’ undeclared here (not in a function); did you mean ‘y1’?
+   83 | void* elemento = top(P1);
+      |                      ^~
+      |                      y1
+exercises.c:85:1: error: expected identifier or ‘(’ before ‘while’
+   85 | while(elemto != NULL)
+      | ^~~~~
+exercises.c:92:13: error: initializer element is not constant
+   92 | void* num = top(auxiliar);
+      |             ^~~
+exercises.c:93:1: error: expected identifier or ‘(’ before ‘while’
+   93 | while(num != NULL)
+      | ^~~~~
+a40780b
