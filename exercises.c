@@ -77,7 +77,7 @@ Puedes usar una pila auxiliar.
 
 
 void copia_pila(Stack* P1, Stack* P2) {
-}
+
 Stack* auxiliar = create_stack();
 void* elemento = top(P1);
 
@@ -95,6 +95,7 @@ while(num != NULL)
       pop(auxiliar);
       num = top(auxiliar);
    }
+}
 /*
 Ejercicio 5.
 La función verifica si la cadena de entrada tiene sus 

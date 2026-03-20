@@ -164,3 +164,15 @@ exercises.c:91:1: error: expected identifier or ‘(’ before ‘while’
    91 | while(num != NULL)
       | ^~~~~
 d649824
+Fri Mar 20 06:17:56 PM UTC 2026: 
+ exercises.c | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:84:7: error: ‘elemto’ undeclared (first use in this function); did you mean ‘elemento’?
+   84 | while(elemto != NULL)
+      |       ^~~~~~
+      |       elemento
+exercises.c:84:7: note: each undeclared identifier is reported only once for each function it appears in
+3f6f0fc
