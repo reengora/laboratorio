@@ -75,9 +75,28 @@ El orden de ambas pilas se debe mantener.
 Puedes usar una pila auxiliar.
 */
 
+
 void copia_pila(Stack* P1, Stack* P2) {
 }
+stack* auxiliar = createStack();
+stack* auxiliar2 = createStack();
+void* elemento = top(P1);
 
+while(elemto != NULL)
+   {
+      push(auxiliar, elemento);
+      push(auxiliar2, elemento);
+      pop(P1);
+      elemento = top(P1);
+   }
+void* num = top(auxiliar);
+while(num != NULL)
+   {
+      push(P2, num);
+      push(P1,num);
+      pop(auxiliar);
+      num = top(auxiliar);
+   }
 /*
 Ejercicio 5.
 La función verifica si la cadena de entrada tiene sus 

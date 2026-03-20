@@ -2,3 +2,49 @@ Fri Mar 20 05:42:50 PM UTC 2026:
  tests:  0|5
 total_score: 0/70
 e1531c3
+Fri Mar 20 06:04:33 PM UTC 2026: 
+ exercises.c | 19 +++++++++++++++++++
+ 1 file changed, 19 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c:81:1: error: unknown type name ‘stack’; did you mean ‘Stack’?
+   81 | stack* auxiliar = createStack();
+      | ^~~~~
+      | Stack
+exercises.c:81:19: error: implicit declaration of function ‘createStack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+   81 | stack* auxiliar = createStack();
+      |                   ^~~~~~~~~~~
+      |                   create_stack
+exercises.c:81:19: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c:81:19: error: initializer element is not constant
+exercises.c:82:1: error: unknown type name ‘stack’; did you mean ‘Stack’?
+   82 | stack* auxiliar2 = createStack();
+      | ^~~~~
+      | Stack
+exercises.c:82:20: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   82 | stack* auxiliar2 = createStack();
+      |                    ^~~~~~~~~~~
+exercises.c:82:20: error: initializer element is not constant
+exercises.c:83:22: error: ‘P1’ undeclared here (not in a function); did you mean ‘y1’?
+   83 | void* elemento = top(P1);
+      |                      ^~
+      |                      y1
+exercises.c:85:1: error: expected identifier or ‘(’ before ‘while’
+   85 | while(elemto != NULL)
+      | ^~~~~
+exercises.c:92:17: error: passing argument 1 of ‘top’ from incompatible pointer type [-Wincompatible-pointer-types]
+   92 | void* num = top(auxiliar);
+      |                 ^~~~~~~~
+      |                 |
+      |                 int *
+In file included from exercises.c:7:
+stack.h:14:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int *’
+   14 | void *top(Stack *stack) { return first(stack); }
+      |           ~~~~~~~^~~~~
+exercises.c:92:13: error: initializer element is not constant
+   92 | void* num = top(auxiliar);
+      |             ^~~
+exercises.c:93:1: error: expected identifier or ‘(’ before ‘while’
+   93 | while(num != NULL)
+      | ^~~~~
+922aeda
