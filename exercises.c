@@ -81,7 +81,7 @@ void copia_pila(Stack* P1, Stack* P2) {
 Stack* auxiliar = create_stack();
 void* elemento = top(P1);
 
-while(elemto != NULL)
+while(elemento != NULL)
    {
       push(auxiliar, elemento);
       pop(P1);
