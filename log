@@ -221,3 +221,9 @@ arraylist.h:20:6: note: declared here
    20 | void pushBack(List *L, void *dato);
       |      ^~~~~~~~
 cf33d39
+Sat Mar 21 03:32:35 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  2|3
+total_score: 20/70
+58c062b
