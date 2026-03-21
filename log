@@ -472,3 +472,25 @@ exercises.c:143:23: error: initialization of ‘char’ from ‘void *’ makes 
       |                       ^~~
 cc1: all warnings being treated as errors
 0a63907
+Sat Mar 21 09:32:50 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:138:80: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  138 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);
+      |                                                                                ^~~~~~~~
+      |                                                                                |
+      |                                                                                char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:142:16: error: implicit declaration of function ‘isEmpty’ [-Wimplicit-function-declaration]
+  142 |             if(isEmpty(abridor))return 0;
+      |                ^~~~~~~
+exercises.c:143:23: error: initialization of ‘char’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  143 |             char ab = top(abridor);
+      |                       ^~~
+605231f
