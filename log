@@ -516,3 +516,72 @@ exercises.c:143:23: error: initialization of ‘char’ from ‘void *’ makes 
   143 |             char ab = top(abridor);
       |                       ^~~
 94e6df5
+Sat Mar 21 09:42:11 PM UTC 2026: 
+ exercises.c | 13 +++++++------
+ 1 file changed, 7 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:80: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |                                                                                ^~~~~~~~
+      |                                                                                |
+      |                                                                                char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:139:10: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |          ^~
+exercises.c:139:90: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |                                                                                          ^~~~
+exercises.c:141:10: error: ‘else’ without a previous ‘if’
+  141 |          else if(caracter == ')' || caracter == ']' || caracter == '}')
+      |          ^~~~
+exercises.c:144:23: error: initialization of ‘char’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  144 |             char ab = top(abridor);
+      |                       ^~~
+exercises.c:145:13: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+  145 |             if(ab == '(' && caracter == ')')pop(abridor);pila--;
+      |             ^~
+exercises.c:145:58: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  145 |             if(ab == '(' && caracter == ')')pop(abridor);pila--;
+      |                                                          ^~~~
+exercises.c:146:13: error: expected ‘}’ before ‘else’
+  146 |             else if(ab == '{' && caracter == '}')pop(abridor);pila--;
+      |             ^~~~
+exercises.c:146:21: error: ‘ab’ undeclared (first use in this function); did you mean ‘abs’?
+  146 |             else if(ab == '{' && caracter == '}')pop(abridor);pila--;
+      |                     ^~
+      |                     abs
+exercises.c:146:21: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:146:13: error: this ‘else’ clause does not guard... [-Werror=misleading-indentation]
+  146 |             else if(ab == '{' && caracter == '}')pop(abridor);pila--;
+      |             ^~~~
+exercises.c:146:63: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘else’
+  146 |             else if(ab == '{' && caracter == '}')pop(abridor);pila--;
+      |                                                               ^~~~
+exercises.c:147:13: error: ‘else’ without a previous ‘if’
+  147 |             else if(ab == '[' && caracter == ']')pop(abridor);pila--;
+      |             ^~~~
+exercises.c:148:13: error: ‘else’ without a previous ‘if’
+  148 |             else return 0;
+      |             ^~~~
+exercises.c: At top level:
+exercises.c:153:4: error: expected identifier or ‘(’ before ‘if’
+  153 |    if(pila == 0)return 1;
+      |    ^~
+exercises.c:157:4: error: expected identifier or ‘(’ before ‘return’
+  157 |    return 0;
+      |    ^~~~~~
+exercises.c:158:1: error: expected identifier or ‘(’ before ‘}’ token
+  158 | }
+      | ^
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:152:7: error: control reaches end of non-void function [-Werror=return-type]
+  152 |       }
+      |       ^
+cc1: all warnings being treated as errors
+0e24bb2
