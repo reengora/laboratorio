@@ -86,7 +86,7 @@ void eliminaElementos(List*L, int elem){
 
    while(comparador != NULL)
       {
-         if(comparador == elem) popCurrent(L);
+         if(*comparador == elem) popCurrent(L);
          comparador = next(L);
       }
 
