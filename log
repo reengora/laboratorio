@@ -585,3 +585,32 @@ exercises.c:152:7: error: control reaches end of non-void function [-Werror=retu
       |       ^
 cc1: all warnings being treated as errors
 0e24bb2
+Sat Mar 21 09:43:50 PM UTC 2026: 
+ exercises.c | 18 +++++++++++++++---
+ 1 file changed, 15 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:80: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |                                                                                ^~~~~~~~
+      |                                                                                |
+      |                                                                                char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:139:10: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |          ^~
+exercises.c:139:90: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  139 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);pila++;
+      |                                                                                          ^~~~
+exercises.c:141:10: error: ‘else’ without a previous ‘if’
+  141 |          else if(caracter == ')' || caracter == ']' || caracter == '}')
+      |          ^~~~
+exercises.c:144:23: error: initialization of ‘char’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  144 |             char ab = top(abridor);
+      |                       ^~~
+cc1: all warnings being treated as errors
+fc996da

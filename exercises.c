@@ -142,9 +142,21 @@ int parentesisBalanceados(char *cadena) {
          {
             if(pila == 0)return 0;
             char ab = top(abridor);
-            if(ab == '(' && caracter == ')')pop(abridor);pila--;
-            else if(ab == '{' && caracter == '}')pop(abridor);pila--;
-            else if(ab == '[' && caracter == ']')pop(abridor);pila--;
+            if(ab == '(' && caracter == ')')
+            {
+               pop(abridor);
+               pila--;
+            }
+            else if(ab == '{' && caracter == '}')
+            {
+               pop(abridor);
+               pila--;
+            }
+            else if(ab == '[' && caracter == ']')
+            {
+               pop(abridor);
+               pila--;
+            }
             else return 0;
             
          }
