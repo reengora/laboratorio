@@ -82,6 +82,14 @@ posiciona en el elemento anterior.
 
 void eliminaElementos(List*L, int elem){
 
+   int* comparador = first(L);
+
+   while(comparador != NULL)
+      {
+         if(comparador == elem) popCurrent(L);
+         comparador = next(L);
+      }
+
 }
 
 /*
