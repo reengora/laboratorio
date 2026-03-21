@@ -247,3 +247,9 @@ exercises.c:67:15: error: assignment to ‘int’ from ‘int *’ makes integer
    67 |          suma += (int*)numero;
       |               ^~
 e310de6
+Sat Mar 21 03:54:47 AM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  3|2
+total_score: 30/70
+3871c07
