@@ -135,12 +135,12 @@ int parentesisBalanceados(char *cadena) {
       {
          char caracter = cadena[i];
          
-         if(caracter == "(" || caracter == "[" || caracter == "{")push(abridor,caracter);
+         if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);
 
          else if(caracter == "(" || caracter == "[" || caracter == "{")
          {
+            if(isEmpty(abridor))return 0;
             char ab = top(abridor);
-            if(ab == NULL)return 0;
             if(ab == '(' && caracter == ')')pop(abridor);
             if(ab == '{' && caracter == '}')pop(abridor);
             if(ab == '[' && caracter == ']')pop(abridor);
@@ -149,7 +149,7 @@ int parentesisBalanceados(char *cadena) {
          }
 
       }
-   if(top(abridor) == NULL)return 1;
+   if(isEmpty(abridor))return 1;
    
    
    

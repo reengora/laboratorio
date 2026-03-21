@@ -317,3 +317,38 @@ exercises.c:143:19: error: comparison between pointer and integer [-Werror]
       |                   ^~
 cc1: all warnings being treated as errors
 57e6399
+Sat Mar 21 09:26:56 PM UTC 2026: 
+ exercises.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:138:80: error: passing argument 2 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  138 |          if(caracter == '(' || caracter == '[' || caracter == '{')push(abridor,caracter);
+      |                                                                                ^~~~~~~~
+      |                                                                                |
+      |                                                                                char
+In file included from exercises.c:7:
+stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |                         ~~~~~~^~~~
+exercises.c:140:27: error: comparison between pointer and integer [-Werror]
+  140 |          else if(caracter == "(" || caracter == "[" || caracter == "{")
+      |                           ^~
+exercises.c:140:27: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:140:46: error: comparison between pointer and integer [-Werror]
+  140 |          else if(caracter == "(" || caracter == "[" || caracter == "{")
+      |                                              ^~
+exercises.c:140:46: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:140:65: error: comparison between pointer and integer [-Werror]
+  140 |          else if(caracter == "(" || caracter == "[" || caracter == "{")
+      |                                                                 ^~
+exercises.c:140:65: error: comparison with string literal results in unspecified behavior [-Werror=address]
+exercises.c:142:16: error: implicit declaration of function ‘isEmpty’ [-Wimplicit-function-declaration]
+  142 |             if(isEmpty(abridor))return 0;
+      |                ^~~~~~~
+exercises.c:143:23: error: initialization of ‘char’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  143 |             char ab = top(abridor);
+      |                       ^~~
+cc1: all warnings being treated as errors
+4ba9e1e
