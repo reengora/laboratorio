@@ -163,7 +163,7 @@ int parentesisBalanceados(char *cadena) {
             }
             else 
             {
-               clean(abridor);
+               free(abridor);
                return 0;
             }
             
@@ -172,7 +172,7 @@ int parentesisBalanceados(char *cadena) {
       }
    if(pila == 0)
    {
-      clean(abridor);
+      free(abridor);
       return 1;
    }
    
