@@ -161,14 +161,20 @@ int parentesisBalanceados(char *cadena) {
                pop(abridor);
                pila--;
             }
-            else return 0;
+            else 
+            {
+               clean(abridor);
+               return 0;
+            }
             
          }
 
       }
-   if(pila == 0)return 1;
-   
-   
+   if(pila == 0)
+   {
+      clean(abridor);
+      return 1;
+   }
    
    return 0;
 }
